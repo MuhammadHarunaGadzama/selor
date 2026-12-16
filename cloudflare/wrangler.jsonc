@@ -1,0 +1,28 @@
+{
+  "$schema": "https://raw.githubusercontent.com/cloudflare/workers-sdk/main/packages/wrangler/config-schema.json",
+  "name": "selor-api",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-16",
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1,
+    "logs": { "enabled": true, "invocation_logs": true },
+    "traces": { "enabled": true, "head_sampling_rate": 1 }
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "selor-db",
+      "database_id": "ccf2cac3-389b-430b-a81b-efbb7a553035"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "PRODUCT_IMAGES",
+      "bucket_name": "selor-product-images"
+    }
+  ],
+  "vars": {
+    "ALLOWED_ORIGINS": "https://selor-9z6q.netlify.app"
+  }
+}

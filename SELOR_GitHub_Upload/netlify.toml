@@ -1,5 +1,5 @@
 [build]
-  publish = "."
+  publish = "SELOR_GitHub_Upload"
 
 [[headers]]
   for = "/*"
